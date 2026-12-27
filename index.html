@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#b5edff" />
+  <title>Wacky Way — Traffic? More like TRAFFIC!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <canvas id="game" aria-label="Wacky Way 3D driving game"></canvas>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Wacky Way home"><span class="brand-mark">W</span><span>WACKY<br><b>WAY!</b></span></a>
+      <div class="hud-stat"><span class="stat-icon">🏁</span><div><small>DISTANCE</small><strong id="distance">0000 <i>m</i></strong></div></div>
+      <div class="hud-stat score-stat"><span class="stat-icon">⭐</span><div><small>BEST RUN</small><strong id="best">0000 <i>m</i></strong></div></div>
+      <button class="sound-button" id="sound" aria-label="Toggle sound">🔊</button>
+    </header>
+
+    <div class="side-label">SUNDAY DRIVE <span>✦</span> EXTREME EDITION</div>
+    <div class="warning-pill"><span class="pulse"></span> TRAFFIC IS WEIRD TODAY</div>
+
+    <section class="intro-card" id="intro">
+      <div class="eyebrow"><span>🚗</span> THE ROAD IS YOUR OYSTER <span>🦪</span></div>
+      <h1>WACKY<br><span>WAY!</span></h1>
+      <p>Weave through traffic.<br>Try not to become a pancake.</p>
+      <button class="start-button" id="start">LET'S ROLL <span>→</span></button>
+      <div class="controls-hint"><span>←</span> <span>→</span> <b>or</b> <kbd>A</kbd> <kbd>D</kbd> <span class="hint-text">to swerve</span></div>
+      <div class="tiny-asterisk">* horn does absolutely nothing useful</div>
+    </section>
+
+    <section class="crash-card hidden" id="crash">
+      <div class="crash-emoji">🤸</div><div class="eyebrow">WELL... THAT HAPPENED</div>
+      <h2>ROAD<br><span>CONFETTI!</span></h2><p>You survived <b id="finalDistance">0 m</b> before the honkening.</p>
+      <button class="start-button" id="retry">ONE MORE GO <span>↻</span></button>
+      <div class="controls-hint"><kbd>SPACE</kbd> to restart</div>
+    </section>
+
+    <div class="bottom-hint"><span class="keycap">←</span><span class="keycap">→</span> STEER CLEAR OF THE CHAOS <span class="bottom-spark">✦</span></div>
+    <div class="speedometer"><div class="speed-label">GOOF<br>FACTOR</div><div class="speed-value" id="speed">0</div><span>km / whee</span><div class="speed-arc"><i></i></div></div>
+    <div class="toast" id="toast">NICE SWERVE! <span>✨</span></div>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
